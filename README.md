@@ -25,29 +25,6 @@ Diets high in ultra-processed foods have been linked to over 30 health condition
 
 ---
 
-## 🗂️ Repository Structure
-
-```
-smartfood-recommender/
-│
-├── data/
-│   ├── Project_Data.csv              # Full dataset (21,408 food products)
-│   └── df2_recommendations.csv       # Recommender output (21,089 substitute pairings)
-│
-├── code/
-│   └── Codes.ipynb                   # Full analysis, modeling, and recommender code
-│
-├── slides/
-│   └── Slides.pdf
-│
-├── report/
-│   └── Project_Report.pdf
-│
-└── README.md
-```
-
----
-
 ## 📊 Dataset
 
 ### Source
